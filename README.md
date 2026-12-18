@@ -2,6 +2,12 @@
 
 Use your phone’s sensors for 25 measurement tools and physics experiments. Both the [iPhone](PhysicsToolbox/) and [Android](android/) apps support English and Simplified Chinese.
 
+| iOS | Android |
+|:---:|:---:|
+| <img src="docs/screenshots/ios-home.png" alt="Physics Toolbox home screen on iOS with motion and environment tools" height="500"> | <img src="docs/screenshots/android-home.png" alt="Physics Toolbox home screen on Android with motion and environment tools" height="500"> |
+
+## Tools
+
 | Group | Tools |
 |---|---|
 | Motion | Bubble level, protractor, g-force meter, gyroscope / tachometer |
