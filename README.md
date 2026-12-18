@@ -2,6 +2,10 @@
 
 Use your phone’s sensors for 25 measurement tools and physics experiments. Both the [iPhone](PhysicsToolbox/) and [Android](android/) apps support English and Simplified Chinese.
 
+**Downloads** · [Android APK](https://github.com/xyghy13/PhysicsToolbox/releases/download/v1.0.0/PhysicsToolbox-1.0.0-Android.apk) · [iOS Simulator for Apple silicon](https://github.com/xyghy13/PhysicsToolbox/releases/download/v1.0.0/PhysicsToolbox-1.0.0-iOS-Simulator-arm64.zip) · [All releases and installation instructions](https://github.com/xyghy13/PhysicsToolbox/releases/latest)
+
+The Android APK uses a debug signing certificate for sideloading. The iPhone IPA requires signing and provisioning before installation.
+
 | iOS | Android |
 |:---:|:---:|
 | <img src="docs/screenshots/ios-home.png" alt="Physics Toolbox home screen on iOS with motion and environment tools" height="500"> | <img src="docs/screenshots/android-home.png" alt="Physics Toolbox home screen on Android with motion and environment tools" height="500"> |
