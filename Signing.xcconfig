@@ -1,0 +1,2 @@
+// Optional signing settings for physical devices.
+#include? "Signing.local.xcconfig"

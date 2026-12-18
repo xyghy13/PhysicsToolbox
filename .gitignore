@@ -1,0 +1,11 @@
+build/
+ToolboxKit/.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+/Signing.local.xcconfig
+*.p12
+*.mobileprovision
+*.jks
+*.keystore

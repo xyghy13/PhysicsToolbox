@@ -1,0 +1,4302 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ rpm · %@ ms per flash": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ rpm · 闪光周期 %@ ms"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld rows": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 行"
+          }
+        }
+      }
+    },
+    "+%lld": {
+      "shouldTranslate": false
+    },
+    "48,000 samples per second, so sounds up to about 20 kHz are captured.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每秒采样 48,000 次，可记录约 20 kHz 以下的声音。"
+          }
+        }
+      }
+    },
+    "A fast Fourier transform splits the microphone signal into its frequencies. The spectrogram shows how the spectrum changes over time.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速傅里叶变换把麦克风信号分解为各个频率。声谱图显示频谱随时间的变化。"
+          }
+        }
+      }
+    },
+    "A flashing light makes a rotating or vibrating object appear still when the flash rate matches its rotation rate (or a whole fraction of it).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当闪光频率等于物体的转速（或其整数分之一）时，旋转或振动的物体看起来是静止的。"
+          }
+        }
+      }
+    },
+    "A mass on a spring oscillates with period T = 2π√(m/k). The accelerometer gives the period; with the phone's mass this gives the spring constant k.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "弹簧上的质量块以周期 T = 2π√(m/k) 振动。加速度计测出周期，结合手机质量即可求出劲度系数 k。"
+          }
+        }
+      }
+    },
+    "A pendulum's period depends on its length and gravity: T = 2π√(L/g). The gyroscope follows the swing, so the period and g can be measured.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单摆的周期取决于摆长和重力：T = 2π√(L/g)。陀螺仪跟踪摆动，从而测出周期和 g。"
+          }
+        }
+      }
+    },
+    "A pressure sensor measures the weight of the air above you. Pressure falls by about 0.12 hPa per metre of height, and changes with the weather.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "气压传感器测量你头顶空气的重量。高度每升高 1 米，气压约下降 0.12 hPa；气压也随天气变化。"
+          }
+        }
+      }
+    },
+    "A slow-motion video (240 frames per second) records an object's position many times a second. Tracking its colour frame by frame gives position, velocity and acceleration.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "慢动作视频（每秒 240 帧）每秒多次记录物体的位置。逐帧追踪它的颜色，即可得到位置、速度和加速度。"
+          }
+        }
+      }
+    },
+    "AR Ruler": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AR 尺子"
+          }
+        }
+      }
+    },
+    "AR needs a real iPhone. Showing a demo measurement.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AR 需要真实的 iPhone。现在显示的是演示测量。"
+          }
+        }
+      }
+    },
+    "ARKit tracks the phone's position using the camera and motion sensors, and finds surfaces. Points are placed where the centre of the screen meets a surface.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ARKit 利用摄像头和运动传感器跟踪手机的位置并识别平面。测量点放在屏幕中心与平面相交的位置。"
+          }
+        }
+      }
+    },
+    "About 0.1° after zeroing. Readings settle within a quarter of a second.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "归零后约 0.1°。读数在四分之一秒内稳定。"
+          }
+        }
+      }
+    },
+    "About 0.1° for slow, steady positions.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓慢、稳定放置时约 0.1°。"
+          }
+        }
+      }
+    },
+    "About 1 cm per metre on textured, well-lit surfaces; worse on blank walls and in the dark. (iPhone 15 has no LiDAR.)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在有纹理、光线充足的表面上约每米 1 cm；空白墙面和暗处误差更大。（iPhone 15 没有激光雷达。）"
+          }
+        }
+      }
+    },
+    "About 2%. The spring's own mass makes k slightly too small; a third of the spring's mass can be added.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "约 2%。弹簧自身的质量会使 k 略微偏小，可把弹簧质量的三分之一计入质量。"
+          }
+        }
+      }
+    },
+    "About ±0.01 g. Updated 100 times per second, so vibrations faster than 50 Hz are not seen.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "约 ±0.01 g。每秒更新 100 次，因此看不到高于 50 Hz 的振动。"
+          }
+        }
+      }
+    },
+    "About ±0.5°/s. It saturates at about 2000°/s (333 rpm).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "约 ±0.5°/s。约 2000°/s（333 rpm）时饱和。"
+          }
+        }
+      }
+    },
+    "About ±1 cent for a steady tone above 80 Hz.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对 80 Hz 以上的稳定音约 ±1 音分。"
+          }
+        }
+      }
+    },
+    "About ±1 µT. Readings from the uncalibrated sensor include the phone's own field.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "约 ±1 µT。未校准传感器的读数包含手机自身的磁场。"
+          }
+        }
+      }
+    },
+    "Above sea level": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "海拔"
+          }
+        }
+      }
+    },
+    "Absolute pressure within about ±1 hPa; changes as small as 0.01 hPa (10 cm of height) are visible.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "绝对气压误差约 ±1 hPa；可分辨小至 0.01 hPa（相当于 10 cm 高度）的变化。"
+          }
+        }
+      }
+    },
+    "Acceleration in three axes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "三轴加速度"
+          }
+        }
+      }
+    },
+    "Acceleration within a few percent when the object is clearly coloured against the background and the scale is accurate.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物体颜色与背景对比明显且比例尺准确时，加速度误差在百分之几以内。"
+          }
+        }
+      }
+    },
+    "Acceleration without gravity": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "去除重力的加速度"
+          }
+        }
+      }
+    },
+    "Accuracy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精度"
+          }
+        }
+      }
+    },
+    "Acoustic Stopwatch": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声控秒表"
+          }
+        }
+      }
+    },
+    "Add points along a path; each segment and the total are measured.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沿路径添加点；测量每一段及总长度。"
+          }
+        }
+      }
+    },
+    "Add the corners of a flat shape in order around its edge.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沿边缘依次添加平面图形的各个角点。"
+          }
+        }
+      }
+    },
+    "Add three points: the middle one is the corner of the angle.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加三个点：中间的点是角的顶点。"
+          }
+        }
+      }
+    },
+    "Add to Favorites": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到收藏"
+          }
+        }
+      }
+    },
+    "Added mass (bag, weights)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附加质量（袋子、砝码）"
+          }
+        }
+      }
+    },
+    "Aim at a surface.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对准一个平面。"
+          }
+        }
+      }
+    },
+    "Aim the cross at a surface or a light. Colour temperature is meaningful for white light only.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把十字对准物体表面或光源。色温只对白光有意义。"
+          }
+        }
+      }
+    },
+    "Air pressure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "气压"
+          }
+        }
+      }
+    },
+    "Air pressure and its trend": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "气压及其趋势"
+          }
+        }
+      }
+    },
+    "Altimeter": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度计"
+          }
+        }
+      }
+    },
+    "Altitude": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "海拔"
+          }
+        }
+      }
+    },
+    "Amplitude": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "振幅"
+          }
+        }
+      }
+    },
+    "An object starts sliding when the slope's angle θ reaches tan θ = μs. While sliding, its acceleration a = g(sin θ − μk cos θ) gives the kinetic friction.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当斜面倾角 θ 满足 tan θ = μs 时，物体开始下滑。下滑时的加速度 a = g(sin θ − μk cos θ) 给出动摩擦因数。"
+          }
+        }
+      }
+    },
+    "Angle": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "角度"
+          }
+        }
+      }
+    },
+    "Angle from horizontal or upright": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相对水平或竖直的角度"
+          }
+        }
+      }
+    },
+    "Angle turned since Set Zero": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自“设为零点”以来转过的角度"
+          }
+        }
+      }
+    },
+    "Angles by tilting the phone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "倾斜手机测角度"
+          }
+        }
+      }
+    },
+    "Angular velocity": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "角速度"
+          }
+        }
+      }
+    },
+    "Aperture": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光圈"
+          }
+        }
+      }
+    },
+    "Area": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "面积"
+          }
+        }
+      }
+    },
+    "Armed: the first loud sound starts the clock": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已就绪：第一声响声开始计时"
+          }
+        }
+      }
+    },
+    "Attitude": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "姿态"
+          }
+        }
+      }
+    },
+    "Automatic gain": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动增益"
+          }
+        }
+      }
+    },
+    "Average": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均"
+          }
+        }
+      }
+    },
+    "Axis with the most vibration: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "振动最强的轴：%@"
+          }
+        }
+      }
+    },
+    "B": {
+      "shouldTranslate": false
+    },
+    "Barometer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "气压计"
+          }
+        }
+      }
+    },
+    "Boiling point of water": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水的沸点"
+          }
+        }
+      }
+    },
+    "Bright workspace or overcast day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明亮的工作区或阴天户外"
+          }
+        }
+      }
+    },
+    "Brightness": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "亮度"
+          }
+        }
+      }
+    },
+    "Bubble Level": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水平仪"
+          }
+        }
+      }
+    },
+    "CSV": {
+      "shouldTranslate": false
+    },
+    "Calibrate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "校准"
+          }
+        }
+      }
+    },
+    "Calibrated field.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已校准的磁场。"
+          }
+        }
+      }
+    },
+    "Calibration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "校准"
+          }
+        }
+      }
+    },
+    "Camera & AR": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头与 AR"
+          }
+        }
+      }
+    },
+    "Camera access is off. Allow it in Settings to measure colour.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头权限已关闭。请在“设置”中允许，以测量颜色。"
+          }
+        }
+      }
+    },
+    "Camera access is off. Allow it in Settings to measure light.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头权限已关闭。请在“设置”中允许，以测量光照。"
+          }
+        }
+      }
+    },
+    "Camera colours are approximate; good for comparisons, not for colour matching.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头测得的颜色是近似值，适合比较，不适合配色。"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "Capture this angle": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "记录此角度"
+          }
+        }
+      }
+    },
+    "Cents": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音分"
+          }
+        }
+      }
+    },
+    "Change from zero": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相对零点的变化"
+          }
+        }
+      }
+    },
+    "Choose a video": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择视频"
+          }
+        }
+      }
+    },
+    "Choose another video": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择其他视频"
+          }
+        }
+      }
+    },
+    "Choose the time span to see a few periods. Tap Freeze to stop the picture. Try a tuning fork, a whistle or different vowels.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择时间跨度以显示几个周期。轻点“冻结”可定格画面。试试音叉、口哨或不同的元音。"
+          }
+        }
+      }
+    },
+    "Chromaticity x, y": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色度坐标 x, y"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除"
+          }
+        }
+      }
+    },
+    "Color Meter": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测色仪"
+          }
+        }
+      }
+    },
+    "Colour temperature": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色温"
+          }
+        }
+      }
+    },
+    "Colour tolerance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "颜色容差"
+          }
+        }
+      }
+    },
+    "Compass": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指南针"
+          }
+        }
+      }
+    },
+    "Complement": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "余角"
+          }
+        }
+      }
+    },
+    "Conversation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交谈声"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已拷贝"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷贝"
+          }
+        }
+      }
+    },
+    "Correct for swing amplitude": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正摆幅影响"
+          }
+        }
+      }
+    },
+    "Course": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "航向"
+          }
+        }
+      }
+    },
+    "Custom": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自定义"
+          }
+        }
+      }
+    },
+    "Cycles": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周期数"
+          }
+        }
+      }
+    },
+    "Dark: twilight or a dim room": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暗：黄昏或昏暗的房间"
+          }
+        }
+      }
+    },
+    "Daylight in the shade": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阴凉处的日光"
+          }
+        }
+      }
+    },
+    "Declination": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁偏角"
+          }
+        }
+      }
+    },
+    "Demo mode": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示模式"
+          }
+        }
+      }
+    },
+    "Demo mode: sensors are simulated": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示模式：传感器数据为模拟值"
+          }
+        }
+      }
+    },
+    "Dim: living room at night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "较暗：夜晚的客厅"
+          }
+        }
+      }
+    },
+    "Direct sunlight": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阳光直射"
+          }
+        }
+      }
+    },
+    "Displacement": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "位移"
+          }
+        }
+      }
+    },
+    "Display": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示"
+          }
+        }
+      }
+    },
+    "Distance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "距离"
+          }
+        }
+      }
+    },
+    "Distance between the sounds": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "两个声源之间的距离"
+          }
+        }
+      }
+    },
+    "Distance to the wall": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "到墙的距离"
+          }
+        }
+      }
+    },
+    "Distance, height, area, angle": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "距离、高度、面积、角度"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
+        }
+      }
+    },
+    "Down-slope acceleration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沿斜面向下的加速度"
+          }
+        }
+      }
+    },
+    "Drag the blue handles to the ends of the scale object.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把蓝色手柄拖到参照物的两端。"
+          }
+        }
+      }
+    },
+    "Drop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下落"
+          }
+        }
+      }
+    },
+    "Drop height": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下落高度"
+          }
+        }
+      }
+    },
+    "Drop the phone only onto a soft cushion or bed, from a low height. Or toss it straight up a little and catch it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只能让手机从低处落到柔软的垫子或床上。也可以把它轻轻竖直上抛再接住。"
+          }
+        }
+      }
+    },
+    "Drop time gives height": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由下落时间求高度"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时长"
+          }
+        }
+      }
+    },
+    "E": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "东"
+          }
+        }
+      }
+    },
+    "EV100": {
+      "shouldTranslate": false
+    },
+    "Echo from a wall (sound travels there and back)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "墙面回声（声音往返一次）"
+          }
+        }
+      }
+    },
+    "Environment": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "环境"
+          }
+        }
+      }
+    },
+    "FFT size": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFT 点数"
+          }
+        }
+      }
+    },
+    "Factor": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系数"
+          }
+        }
+      }
+    },
+    "Falling: weather may get worse": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下降：天气可能转坏"
+          }
+        }
+      }
+    },
+    "Falling…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下落中…"
+          }
+        }
+      }
+    },
+    "Fast": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快"
+          }
+        }
+      }
+    },
+    "Favorites": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收藏"
+          }
+        }
+      }
+    },
+    "Film a moving object side-on from a tripod, with something of known length in the picture (a metre stick works well). A brightly coloured ball against a plain background tracks best.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用三脚架从侧面拍摄运动的物体，画面中要有已知长度的参照物（米尺就很好）。纯色背景前颜色鲜艳的球最容易追踪。"
+          }
+        }
+      }
+    },
+    "Film from a tripod, side-on, with something of known length in the picture. Tap the object to pick its colour, set the scale with the two handles, then track.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用三脚架从侧面拍摄，画面中要有已知长度的参照物。轻点物体以选取颜色，用两个手柄设置比例尺，然后开始追踪。"
+          }
+        }
+      }
+    },
+    "Fixed daylight white balance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "固定日光白平衡"
+          }
+        }
+      }
+    },
+    "Flash length": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "闪光时长"
+          }
+        }
+      }
+    },
+    "Flash rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "闪光频率"
+          }
+        }
+      }
+    },
+    "Flashing light for rotation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用闪光观察旋转"
+          }
+        }
+      }
+    },
+    "Flashing lights can trigger seizures in people with photosensitive epilepsy.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "闪烁的光可能诱发光敏性癫痫患者发作。"
+          }
+        }
+      }
+    },
+    "Floor height": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "层高"
+          }
+        }
+      }
+    },
+    "Floors": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "楼层"
+          }
+        }
+      }
+    },
+    "Free Fall Lab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由落体实验"
+          }
+        }
+      }
+    },
+    "Freeze": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冻结"
+          }
+        }
+      }
+    },
+    "Frequencies and spectrogram": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频率与声谱图"
+          }
+        }
+      }
+    },
+    "Frequencies up to 50 Hz (half the 100 Hz sample rate). Faster vibrations appear at wrong, lower frequencies.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可测 50 Hz 以下的频率（100 Hz 采样率的一半）。更快的振动会显示在错误的较低频率上。"
+          }
+        }
+      }
+    },
+    "Frequency": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频率"
+          }
+        }
+      }
+    },
+    "Frequency is exact to the sample rate; the iPhone speaker reproduces little below about 200 Hz.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频率精确到采样率；iPhone 扬声器对约 200 Hz 以下的声音几乎无法重放。"
+          }
+        }
+      }
+    },
+    "Frequency resolution is the sample rate divided by the FFT size (about 12 Hz for 4096 points); the peak is interpolated to well below that.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频率分辨率等于采样率除以 FFT 点数（4096 点时约 12 Hz）；峰值经插值后精度远高于此。"
+          }
+        }
+      }
+    },
+    "Frequency weighting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频率计权"
+          }
+        }
+      }
+    },
+    "Friction Lab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摩擦实验"
+          }
+        }
+      }
+    },
+    "From": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起始"
+          }
+        }
+      }
+    },
+    "Front–back": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前后"
+          }
+        }
+      }
+    },
+    "G": {
+      "shouldTranslate": false
+    },
+    "G-Force Meter": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加速度计"
+          }
+        }
+      }
+    },
+    "GPS Speedometer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS 测速仪"
+          }
+        }
+      }
+    },
+    "Gain": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "增益"
+          }
+        }
+      }
+    },
+    "Gravitational acceleration g": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重力加速度 g"
+          }
+        }
+      }
+    },
+    "Green: angle (°). Orange: acceleration down the slope (m/s²).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "绿色：角度（°）。橙色：沿斜面向下的加速度（m/s²）。"
+          }
+        }
+      }
+    },
+    "Gyroscope": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "陀螺仪"
+          }
+        }
+      }
+    },
+    "Hang the phone (in a bag if needed, and add its mass) from the spring, pull it down a little and let go.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机挂在弹簧上（需要时装在袋子里，并计入袋子的质量），向下拉一点后松手。"
+          }
+        }
+      }
+    },
+    "Hang the phone on a string, measure the length from the pivot to the middle of the phone, and let it swing gently in one plane.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用绳子把手机吊起来，测量从悬点到手机中心的长度，让它在一个平面内轻轻摆动。"
+          }
+        }
+      }
+    },
+    "Height": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度"
+          }
+        }
+      }
+    },
+    "Height change and floors": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度变化与楼层"
+          }
+        }
+      }
+    },
+    "Height change since reset": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自重置以来的高度变化"
+          }
+        }
+      }
+    },
+    "Height changes come from changes in air pressure (about 12 Pa per metre). Height above sea level comes from GPS combined with the barometer.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度变化由气压变化得出（每米约 12 Pa）。海拔由 GPS 结合气压计得出。"
+          }
+        }
+      }
+    },
+    "Height of the throw": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上抛高度"
+          }
+        }
+      }
+    },
+    "Height y(t)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度 y(t)"
+          }
+        }
+      }
+    },
+    "Highest": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高"
+          }
+        }
+      }
+    },
+    "Hold": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持"
+          }
+        }
+      }
+    },
+    "Hold the phone flat, away from metal, magnets and electronics. If the accuracy is poor, move the phone in a figure of eight.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将手机平放，远离金属、磁铁和电子设备。如果精度较差，请把手机按“8”字形移动。"
+          }
+        }
+      }
+    },
+    "Hold the phone next to a lux meter, aimed the same way, enter its reading and tap Match.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机放在照度计旁，朝向相同，输入照度计的读数后轻点“匹配”。"
+          }
+        }
+      }
+    },
+    "Home lighting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "家庭照明"
+          }
+        }
+      }
+    },
+    "Horizontal acceleration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水平加速度"
+          }
+        }
+      }
+    },
+    "Horizontal position x(t)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水平位置 x(t)"
+          }
+        }
+      }
+    },
+    "Horizontal speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水平速度"
+          }
+        }
+      }
+    },
+    "How it works": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作原理"
+          }
+        }
+      }
+    },
+    "How to use it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
+          }
+        }
+      }
+    },
+    "Hue": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色相"
+          }
+        }
+      }
+    },
+    "Hz": {
+      "shouldTranslate": false
+    },
+    "ISO": {
+      "shouldTranslate": false
+    },
+    "Ignore after a sound": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "响声后忽略"
+          }
+        }
+      }
+    },
+    "Illuminance (estimate)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照度（估计值）"
+          }
+        }
+      }
+    },
+    "Illuminance estimate in lux": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以勒克斯为单位估计照度"
+          }
+        }
+      }
+    },
+    "Impact speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "落地速度"
+          }
+        }
+      }
+    },
+    "Implied air temperature": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推算气温"
+          }
+        }
+      }
+    },
+    "In free fall the accelerometer reads almost zero. The time without gravity gives the height: h = ½gt² for a drop, h = gt²/8 for a throw.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由落体时加速度计读数几乎为零。失重时间给出高度：下落时 h = ½gt²，上抛时 h = gt²/8。"
+          }
+        }
+      }
+    },
+    "Incline angle": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "斜面倾角"
+          }
+        }
+      }
+    },
+    "Include gravity": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包含重力"
+          }
+        }
+      }
+    },
+    "Initial vertical speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "初始竖直速度"
+          }
+        }
+      }
+    },
+    "Last 6 seconds; frequency on a log scale (Hz).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近 6 秒；频率为对数刻度（Hz）。"
+          }
+        }
+      }
+    },
+    "Launch speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "抛出速度"
+          }
+        }
+      }
+    },
+    "Lay the phone on the surface, or stand it on one of its edges. Tap Zero on a surface you know is level to remove the phone's own offset (a camera bump or case tilts it).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机平放在表面上，或将其一边立在表面上。在确定水平的表面上轻点“归零”，以消除手机自身的偏差（摄像头凸起或保护壳会使它倾斜）。"
+          }
+        }
+      }
+    },
+    "Leave at ×1 for videos recorded here. Use it for a file that plays back slowed down (for example ×8 for 240 fps saved as 30 fps).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在本应用中录制的视频保持 ×1。用于以慢速回放的文件（例如以 30 fps 保存的 240 fps 视频设为 ×8）。"
+          }
+        }
+      }
+    },
+    "Left–right": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左右"
+          }
+        }
+      }
+    },
+    "Length to the phone's centre": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "到手机中心的长度"
+          }
+        }
+      }
+    },
+    "Leq": {
+      "shouldTranslate": false
+    },
+    "Level": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电平"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光源"
+          }
+        }
+      }
+    },
+    "Light Meter": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照度计"
+          }
+        }
+      }
+    },
+    "Light: the ambient light sensor is private, so the light meter estimates lux from the camera.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光照：环境光传感器不对应用开放，因此照度计通过摄像头估计照度。"
+          }
+        }
+      }
+    },
+    "Live sound waveform": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时声音波形"
+          }
+        }
+      }
+    },
+    "Location access is off, so only magnetic north is available.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "定位权限已关闭，只能显示磁北。"
+          }
+        }
+      }
+    },
+    "Location access is off. Allow it in Settings to measure speed and position.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "定位权限已关闭。请在“设置”中允许，以测量速度和位置。"
+          }
+        }
+      }
+    },
+    "Logarithmic": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对数"
+          }
+        }
+      }
+    },
+    "Loud, like busy traffic": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "响，如繁忙的交通"
+          }
+        }
+      }
+    },
+    "Lowest": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低"
+          }
+        }
+      }
+    },
+    "Lying flat": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平放"
+          }
+        }
+      }
+    },
+    "Magnetic and true heading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁航向与真航向"
+          }
+        }
+      }
+    },
+    "Magnetic field and metal finder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁场与金属探测"
+          }
+        }
+      }
+    },
+    "Magnetic heading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁航向"
+          }
+        }
+      }
+    },
+    "Magnetic north": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁北"
+          }
+        }
+      }
+    },
+    "Magnetometer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁力计"
+          }
+        }
+      }
+    },
+    "Main vibration frequency": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主振动频率"
+          }
+        }
+      }
+    },
+    "Mass": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "质量"
+          }
+        }
+      }
+    },
+    "Match the current reading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匹配当前读数"
+          }
+        }
+      }
+    },
+    "Max": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大"
+          }
+        }
+      }
+    },
+    "Metal finder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金属探测"
+          }
+        }
+      }
+    },
+    "Microphone access is off. Allow it in Settings to use the sound tools.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "麦克风权限已关闭。请在“设置”中允许，以使用声音工具。"
+          }
+        }
+      }
+    },
+    "Min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最小"
+          }
+        }
+      }
+    },
+    "Mode": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模式"
+          }
+        }
+      }
+    },
+    "Moderate, like a quiet office": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适中，如安静的办公室"
+          }
+        }
+      }
+    },
+    "Motion": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运动"
+          }
+        }
+      }
+    },
+    "Move the iPhone more slowly.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请更缓慢地移动 iPhone。"
+          }
+        }
+      }
+    },
+    "Move the iPhone slowly to find surfaces.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓慢移动 iPhone 以寻找平面。"
+          }
+        }
+      }
+    },
+    "Move the phone in a figure of eight to calibrate the compass.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机按“8”字形移动以校准指南针。"
+          }
+        }
+      }
+    },
+    "Move the phone slowly until surfaces are found. Aim the cross at a point and tap Add. For height, put the first point on the floor, then aim at the top.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓慢移动手机直到识别出平面。把十字对准一个点，轻点“添加”。测高度时，先把第一个点放在地面上，再对准顶部。"
+          }
+        }
+      }
+    },
+    "N": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "北"
+          }
+        }
+      }
+    },
+    "NE": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "东北"
+          }
+        }
+      }
+    },
+    "NW": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西北"
+          }
+        }
+      }
+    },
+    "No torch here: the screen flashes instead.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备没有手电筒，改用屏幕闪光。"
+          }
+        }
+      }
+    },
+    "Noise": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "噪声"
+          }
+        }
+      }
+    },
+    "North": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "北向"
+          }
+        }
+      }
+    },
+    "Not available on this iPhone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 iPhone 不支持"
+          }
+        }
+      }
+    },
+    "Not enough detail: aim at a textured, well-lit surface.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "细节不足：请对准有纹理、光线充足的表面。"
+          }
+        }
+      }
+    },
+    "Not set": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未设置"
+          }
+        }
+      }
+    },
+    "Note": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音名"
+          }
+        }
+      }
+    },
+    "Object colour": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物体颜色"
+          }
+        }
+      }
+    },
+    "Office or classroom lighting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "办公室或教室照明"
+          }
+        }
+      }
+    },
+    "Offset": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偏移量"
+          }
+        }
+      }
+    },
+    "On: colours of lights and surfaces are measured as they are. Off: the camera corrects colour casts like your eyes do.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开：按光源和表面的真实颜色测量。关闭：摄像头会像人眼一样校正偏色。"
+          }
+        }
+      }
+    },
+    "Only drop the phone onto something soft, like a bed or a thick cushion, from a low height.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只能让手机从低处落到柔软的东西上，比如床或厚垫子。"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开设置"
+          }
+        }
+      }
+    },
+    "Opening the video…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在打开视频…"
+          }
+        }
+      }
+    },
+    "Oscillation gives the spring constant": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由振动求劲度系数"
+          }
+        }
+      }
+    },
+    "Oscilloscope": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "示波器"
+          }
+        }
+      }
+    },
+    "Painfully loud: protect your hearing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "响到刺耳：请保护听力"
+          }
+        }
+      }
+    },
+    "Peak": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "峰值"
+          }
+        }
+      }
+    },
+    "Peak hold": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "峰值保持"
+          }
+        }
+      }
+    },
+    "Pendulum": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单摆"
+          }
+        }
+      }
+    },
+    "Pendulum Lab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单摆实验"
+          }
+        }
+      }
+    },
+    "Per division": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每格"
+          }
+        }
+      }
+    },
+    "Perimeter %@ %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周长 %@ %@"
+          }
+        }
+      }
+    },
+    "Period": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周期"
+          }
+        }
+      }
+    },
+    "Period of a pendulum gives g": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由单摆周期求 g"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手机"
+          }
+        }
+      }
+    },
+    "Phone (set in Settings)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手机（在设置中设定）"
+          }
+        }
+      }
+    },
+    "Physics Labs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物理实验"
+          }
+        }
+      }
+    },
+    "Physics Toolbox": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物理工具箱"
+          }
+        }
+      }
+    },
+    "Pink noise": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "粉红噪声"
+          }
+        }
+      }
+    },
+    "Pitch": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "俯仰"
+          }
+        }
+      }
+    },
+    "Pitch, note and cents": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音高、音名与音分"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "播放"
+          }
+        }
+      }
+    },
+    "Play a steady sound (or use a 94 dB calibrator), read a reference sound level meter next to the phone, enter its value and tap Match.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "播放稳定的声音（或使用 94 dB 声校准器），读取手机旁参考声级计的数值，输入后轻点“匹配”。"
+          }
+        }
+      }
+    },
+    "Play one note at a time close to the phone. The needle shows how many cents (hundredths of a semitone) it is sharp or flat.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "靠近手机一次演奏一个音。指针显示音高偏高或偏低多少音分（半音的百分之一）。"
+          }
+        }
+      }
+    },
+    "Play or sing a note and look for its fundamental and harmonics. The strongest frequency is shown with its musical note.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演奏或唱一个音，观察它的基频和谐波。最强的频率会连同音名一起显示。"
+          }
+        }
+      }
+    },
+    "Played slowed down": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "慢放倍数"
+          }
+        }
+      }
+    },
+    "Point the bottom of the phone at the sound. Leq is the average level since Reset, Max the highest level. Calibrate the offset against a sound level meter or a 94 dB calibrator.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机底部对准声源。Leq 是自重置以来的平均声级，最大是最高声级。可用声级计或 94 dB 声校准器校准偏移量。"
+          }
+        }
+      }
+    },
+    "Point the camera at the scene, or use the front camera facing the light. Enter a reference meter's reading to calibrate.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把摄像头对准场景，或用前置摄像头对着光源。输入参考照度计的读数即可校准。"
+          }
+        }
+      }
+    },
+    "Points tracked: %lld. Fit quality R² = %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪点数：%lld。拟合优度 R² = %@。"
+          }
+        }
+      }
+    },
+    "Position": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "位置"
+          }
+        }
+      }
+    },
+    "Position usually within 5 m outdoors; speed within about 0.5 km/h when moving steadily.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "户外位置误差通常在 5 m 以内；匀速移动时速度误差约 0.5 km/h。"
+          }
+        }
+      }
+    },
+    "Pressure altitude": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "气压高度"
+          }
+        }
+      }
+    },
+    "Protractor": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "量角器"
+          }
+        }
+      }
+    },
+    "Put the first point on the floor, then aim at the top and tap Add.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把第一个点放在地面上，然后对准顶部并轻点“添加”。"
+          }
+        }
+      }
+    },
+    "Put the phone (or the phone in a box) on a board and raise one end slowly. The angle is caught automatically when it starts to slide.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机（或装着手机的盒子）放在木板上，慢慢抬起一端。开始下滑时会自动记录角度。"
+          }
+        }
+      }
+    },
+    "Put the phone against the first line or surface and tap Set Zero. Then turn it against the second one and read the angle.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机贴住第一条线或第一个面，轻点“设为零点”。再把它转到贴住第二条线或第二个面，读出角度。"
+          }
+        }
+      }
+    },
+    "Put the phone on a turntable, wheel or spinning chair to read its speed in RPM. Rotation about the screen's axis (z) is a turntable's rotation.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机放在转盘、轮子或转椅上，读出以 rpm 为单位的转速。绕屏幕法线（z 轴）的旋转就是转盘的旋转。"
+          }
+        }
+      }
+    },
+    "Put the phone on a washing machine, a table or a bridge. The strongest frequency and the size of the vibration are shown.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把手机放在洗衣机、桌子或桥上。显示最强的振动频率和振动大小。"
+          }
+        }
+      }
+    },
+    "Quiet, like a library": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安静，如图书馆"
+          }
+        }
+      }
+    },
+    "R": {
+      "shouldTranslate": false
+    },
+    "RGB, hex and colour temperature": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RGB、十六进制与色温"
+          }
+        }
+      }
+    },
+    "RMS": {
+      "shouldTranslate": false
+    },
+    "Raise the board slowly until the phone slides. Each slide is added here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "慢慢抬起木板直到手机下滑。每次下滑都会记录在这里。"
+          }
+        }
+      }
+    },
+    "Raw sensor: includes the phone's own field.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始传感器数据：包含手机自身的磁场。"
+          }
+        }
+      }
+    },
+    "Re-arm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新就绪"
+          }
+        }
+      }
+    },
+    "Record": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "记录"
+          }
+        }
+      }
+    },
+    "Record slow motion": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "录制慢动作"
+          }
+        }
+      }
+    },
+    "Reference A4": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准音 A4"
+          }
+        }
+      }
+    },
+    "Reference reading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参考读数"
+          }
+        }
+      }
+    },
+    "Relative height to about 0.1 m over a few minutes; weather slowly shifts it over hours.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "几分钟内相对高度精度约 0.1 m；数小时内会随天气缓慢漂移。"
+          }
+        }
+      }
+    },
+    "Remove from Favorites": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从收藏中移除"
+          }
+        }
+      }
+    },
+    "Replaces the sensors with generated signals, to try the tools without an experiment. Always on in the simulator.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用生成的信号代替传感器，无需做实验即可试用各工具。在模拟器中始终打开。"
+          }
+        }
+      }
+    },
+    "Reset": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置"
+          }
+        }
+      }
+    },
+    "Reset all calibrations": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置所有校准"
+          }
+        }
+      }
+    },
+    "Reset all calibrations?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要重置所有校准吗？"
+          }
+        }
+      }
+    },
+    "Reset min/max": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置最小/最大值"
+          }
+        }
+      }
+    },
+    "Reset peak": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置峰值"
+          }
+        }
+      }
+    },
+    "Reset trip": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置行程"
+          }
+        }
+      }
+    },
+    "Reset zero": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除零点"
+          }
+        }
+      }
+    },
+    "Resolution %@ Hz, window %@ ms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分辨率 %@ Hz，窗长 %@ ms"
+          }
+        }
+      }
+    },
+    "Restore default": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复默认"
+          }
+        }
+      }
+    },
+    "Results": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果"
+          }
+        }
+      }
+    },
+    "Rising: weather may improve": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上升：天气可能好转"
+          }
+        }
+      }
+    },
+    "Roll": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "横滚"
+          }
+        }
+      }
+    },
+    "Rotation from upright": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相对竖直的旋转角"
+          }
+        }
+      }
+    },
+    "Rotation rate and RPM": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "角速度与转速"
+          }
+        }
+      }
+    },
+    "Rotation speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "转速"
+          }
+        }
+      }
+    },
+    "Roughly ±20% after calibration; uncalibrated, within a factor of 2. Very dark and very bright scenes are less accurate.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "校准后约 ±20%；未校准时可能相差一倍。很暗和很亮的场景精度较低。"
+          }
+        }
+      }
+    },
+    "Running: the next sound stops it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "计时中：下一声响声停止计时"
+          }
+        }
+      }
+    },
+    "S": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "南"
+          }
+        }
+      }
+    },
+    "SE": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "东南"
+          }
+        }
+      }
+    },
+    "SW": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西南"
+          }
+        }
+      }
+    },
+    "Satellite positioning (GPS, Galileo, BeiDou and others, on two frequencies) gives position; speed comes from the Doppler shift of the satellite signals.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "卫星定位（GPS、伽利略、北斗等，双频）给出位置；速度来自卫星信号的多普勒频移。"
+          }
+        }
+      }
+    },
+    "Saturation": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "饱和度"
+          }
+        }
+      }
+    },
+    "Sawtooth": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锯齿波"
+          }
+        }
+      }
+    },
+    "Scale length": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参照长度"
+          }
+        }
+      }
+    },
+    "Screen": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕"
+          }
+        }
+      }
+    },
+    "Screen from horizontal": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "屏幕相对水平的角度"
+          }
+        }
+      }
+    },
+    "Sea-level pressure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "海平面气压"
+          }
+        }
+      }
+    },
+    "Search tools": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索工具"
+          }
+        }
+      }
+    },
+    "Set Zero": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设为零点"
+          }
+        }
+      }
+    },
+    "Set the threshold above the background noise. To measure the speed of sound, stand a known distance from a wall and time a clap's echo (twice the distance), or use two people clapping at two phones.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把阈值设在背景噪声之上。测声速时，站在离墙已知距离处，测量拍手声的回声时间（声音走过两倍距离），或由两个人在两部手机旁拍手。"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        }
+      }
+    },
+    "Setup": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        }
+      }
+    },
+    "Shine the light on a fan or wheel and adjust the frequency until the object stands still. Its rate is the frequency (or a multiple of it).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用闪光照射风扇或轮子，调节频率直到物体看起来静止。它的转速就是闪光频率（或其整数倍）。"
+          }
+        }
+      }
+    },
+    "Shutter": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快门"
+          }
+        }
+      }
+    },
+    "Simulated sensor data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模拟传感器数据"
+          }
+        }
+      }
+    },
+    "Sine": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正弦波"
+          }
+        }
+      }
+    },
+    "Sliding angle gives μ": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由滑动角求 μ"
+          }
+        }
+      }
+    },
+    "Sliding!": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下滑了！"
+          }
+        }
+      }
+    },
+    "Slope": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "坡度"
+          }
+        }
+      }
+    },
+    "Slow": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "慢"
+          }
+        }
+      }
+    },
+    "Sound": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声音"
+          }
+        }
+      }
+    },
+    "Sound Level Meter": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声级计"
+          }
+        }
+      }
+    },
+    "Spectrogram": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声谱图"
+          }
+        }
+      }
+    },
+    "Spectrum": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频谱"
+          }
+        }
+      }
+    },
+    "Spectrum (0–50 Hz)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频谱（0–50 Hz）"
+          }
+        }
+      }
+    },
+    "Spectrum Analyzer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频谱分析仪"
+          }
+        }
+      }
+    },
+    "Speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "速度"
+          }
+        }
+      }
+    },
+    "Speed of sound": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声速"
+          }
+        }
+      }
+    },
+    "Speed, position and distance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "速度、位置与距离"
+          }
+        }
+      }
+    },
+    "Spring Lab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "弹簧实验"
+          }
+        }
+      }
+    },
+    "Spring constant k": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "劲度系数 k"
+          }
+        }
+      }
+    },
+    "Square": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "方波"
+          }
+        }
+      }
+    },
+    "Standing on an edge": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "侧立"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始"
+          }
+        }
+      }
+    },
+    "Start quietly. Loud high tones can damage hearing and speakers.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从小音量开始。响亮的高音可能损伤听力和扬声器。"
+          }
+        }
+      }
+    },
+    "Steady": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平稳"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Stopped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        }
+      }
+    },
+    "Stroboscope": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "频闪仪"
+          }
+        }
+      }
+    },
+    "Sweep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫频"
+          }
+        }
+      }
+    },
+    "Sweeping": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫频中"
+          }
+        }
+      }
+    },
+    "Tap Reset at the start, then climb stairs or ride a lift. Set the floor height to count floors.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始时轻点“重置”，然后爬楼梯或乘电梯。设置层高即可计算楼层数。"
+          }
+        }
+      }
+    },
+    "Tap Zero away from metal, then move the phone slowly over a wall or table: the change grows near steel studs, screws and magnets. Turn on the sound to hear it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在远离金属处轻点“归零”，然后把手机慢慢移过墙面或桌面：靠近钢龙骨、螺丝和磁铁时变化会增大。打开声音可以听到提示。"
+          }
+        }
+      }
+    },
+    "Tap the moving object to pick its colour.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点运动的物体以选取它的颜色。"
+          }
+        }
+      }
+    },
+    "Tap to stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点停止"
+          }
+        }
+      }
+    },
+    "Target": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目标"
+          }
+        }
+      }
+    },
+    "Temperature and humidity: the iPhone has no sensor apps can read. Use a Bluetooth thermometer.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "温度和湿度：iPhone 没有可供应用读取的传感器。请使用蓝牙温度计。"
+          }
+        }
+      }
+    },
+    "The YIN algorithm finds the repeating period of the sound, which gives its fundamental frequency even when harmonics are stronger.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YIN 算法找出声音的重复周期，即使谐波比基频更强也能得到基频。"
+          }
+        }
+      }
+    },
+    "The accelerometer measures acceleration along three axes, including gravity (1 g = 9.81 m/s²). With gravity removed, it shows only the phone's own acceleration.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加速度计测量三个轴上的加速度，其中包括重力（1 g = 9.81 m/s²）。去除重力后只显示手机自身的加速度。"
+          }
+        }
+      }
+    },
+    "The accelerometer measures the direction of gravity. When the phone is level, gravity points straight through the screen; any tilt shows up as a sideways component.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加速度计测量重力的方向。手机水平时，重力垂直穿过屏幕；任何倾斜都会产生侧向分量。"
+          }
+        }
+      }
+    },
+    "The accelerometer records vibrations; a Fourier transform shows their frequencies.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加速度计记录振动，傅里叶变换显示振动的频率。"
+          }
+        }
+      }
+    },
+    "The angle between two directions of gravity relative to the phone is the angle the phone has turned through.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相对于手机的两个重力方向之间的夹角，就是手机转过的角度。"
+          }
+        }
+      }
+    },
+    "The camera averages the colour in the middle of the frame. White balance is fixed to daylight so colours of lights and surfaces are measured, not corrected.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头对画面中央的颜色取平均。白平衡固定为日光，因此测得的是光源和表面的真实颜色，而不是校正后的颜色。"
+          }
+        }
+      }
+    },
+    "The camera couldn't be started.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法启动摄像头。"
+          }
+        }
+      }
+    },
+    "The gyroscope measures how fast the phone rotates about each of its three axes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "陀螺仪测量手机绕三个轴旋转的快慢。"
+          }
+        }
+      }
+    },
+    "The iPhone's ambient light sensor isn't available to apps, so this estimates illuminance from the camera's exposure: aperture, shutter time and ISO, assuming an average scene.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 的环境光传感器不对应用开放，因此本工具根据摄像头的曝光参数（光圈、快门时间和 ISO）并假设平均场景来估计照度。"
+          }
+        }
+      }
+    },
+    "The magnetometer measures Earth's magnetic field. Magnetic north comes from its horizontal direction; true north adds the local declination from your location.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁力计测量地磁场。磁北由地磁场的水平方向得出；真北再加上你所在位置的磁偏角。"
+          }
+        }
+      }
+    },
+    "The magnetometer measures the magnetic field in microtesla along three axes. Earth's field is 25–65 µT; magnets, steel and wires carrying current change it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁力计测量三个轴上的磁场，单位为微特斯拉。地磁场为 25–65 µT；磁铁、钢铁和载流导线会改变它。"
+          }
+        }
+      }
+    },
+    "The microphone couldn't be started. Another app may be using it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法启动麦克风。可能有其他应用正在使用它。"
+          }
+        }
+      }
+    },
+    "The microphone signal is filtered with a frequency weighting (A matches the ear's sensitivity at normal levels) and averaged with a time constant (Fast 125 ms, Slow 1 s).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "麦克风信号先经过频率计权（A 计权对应人耳在一般声级下的灵敏度），再按时间常数平均（快 125 ms，慢 1 s）。"
+          }
+        }
+      }
+    },
+    "The object wasn't found in enough frames. Pick its colour again or raise the tolerance.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在足够多的帧中没有找到物体。请重新选取颜色或提高容差。"
+          }
+        }
+      }
+    },
+    "The offset converts the microphone's digital level into sound pressure level. Each iPhone differs a little.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偏移量把麦克风的数字电平换算为声压级。每部 iPhone 略有不同。"
+          }
+        }
+      }
+    },
+    "The speaker plays a computed waveform. A sweep glides through frequencies, logarithmically so each octave takes the same time.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扬声器播放计算生成的波形。扫频按对数方式滑过各个频率，每个八度用时相同。"
+          }
+        }
+      }
+    },
+    "The spring lab uses the phone's mass. Include the case if you leave it on.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "弹簧实验会用到手机的质量。如果戴着保护壳，请把保护壳计算在内。"
+          }
+        }
+      }
+    },
+    "The stopwatch starts on the first loud sound and stops on the next one, timed to the audio sample (1/48,000 s).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "秒表在第一声响声时开始，在下一声响声时停止，计时精确到一个音频采样（1/48,000 s）。"
+          }
+        }
+      }
+    },
+    "The torch can't switch faster than about 25 times a second, so use it for slow rotations. Avoid if flashing lights affect you.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手电筒每秒最多切换约 25 次，只适合观察慢速旋转。如果闪光会让你不适，请避免使用。"
+          }
+        }
+      }
+    },
+    "The trend appears after a minute of readings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读数一分钟后显示趋势。"
+          }
+        }
+      }
+    },
+    "The waveform is the microphone signal itself: air pressure against time. A trigger starts each sweep at the same point of the wave, so periodic sounds stand still.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "波形就是麦克风信号本身：气压随时间的变化。触发使每次扫描都从波形的同一点开始，因此周期性声音的波形保持静止。"
+          }
+        }
+      }
+    },
+    "Theory: T = 2π√(L/g). For L = %@ m and g = 9.81 m/s², T = %@ s.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "理论：T = 2π√(L/g)。当 L = %@ m、g = 9.81 m/s² 时，T = %@ s。"
+          }
+        }
+      }
+    },
+    "Threshold": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阈值"
+          }
+        }
+      }
+    },
+    "Tilt in two axes or on an edge": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "双轴倾斜或侧立倾斜"
+          }
+        }
+      }
+    },
+    "Time in the air": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "滞空时间"
+          }
+        }
+      }
+    },
+    "Time span": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时间跨度"
+          }
+        }
+      }
+    },
+    "Time to ±10 ms, so the height within a few percent for drops of half a metre or more.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时间精度 ±10 ms，因此半米以上的下落高度误差在百分之几以内。"
+          }
+        }
+      }
+    },
+    "Time weighting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时间计权"
+          }
+        }
+      }
+    },
+    "Timing started by a sound": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由声音触发计时"
+          }
+        }
+      }
+    },
+    "Timing to about 0.1 ms; the sound's own rise time matters more.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "计时精度约 0.1 ms；声音本身的上升时间影响更大。"
+          }
+        }
+      }
+    },
+    "To": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结束"
+          }
+        }
+      }
+    },
+    "Tone Generator": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音频发生器"
+          }
+        }
+      }
+    },
+    "Tones, noise and sweeps": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "纯音、噪声与扫频"
+          }
+        }
+      }
+    },
+    "Torch": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手电筒"
+          }
+        }
+      }
+    },
+    "Toss and catch": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上抛接住"
+          }
+        }
+      }
+    },
+    "Total": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合计"
+          }
+        }
+      }
+    },
+    "Total acceleration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总加速度"
+          }
+        }
+      }
+    },
+    "Total field": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总磁场"
+          }
+        }
+      }
+    },
+    "Track": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪"
+          }
+        }
+      }
+    },
+    "Track a ball in slow-motion video": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在慢动作视频中追踪小球"
+          }
+        }
+      }
+    },
+    "Tracking isn't available.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法进行跟踪。"
+          }
+        }
+      }
+    },
+    "Tracking…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在追踪…"
+          }
+        }
+      }
+    },
+    "Trend per 3 h": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 小时变化"
+          }
+        }
+      }
+    },
+    "Trials": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "试验记录"
+          }
+        }
+      }
+    },
+    "Triangle": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "三角波"
+          }
+        }
+      }
+    },
+    "Trigger": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触发"
+          }
+        }
+      }
+    },
+    "True heading": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真航向"
+          }
+        }
+      }
+    },
+    "True north": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真北"
+          }
+        }
+      }
+    },
+    "True north needs your location. Magnetic north is shown until it's known.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真北需要你的位置。获得位置前显示磁北。"
+          }
+        }
+      }
+    },
+    "Try the sample clip": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "试用示例视频"
+          }
+        }
+      }
+    },
+    "Tuner": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "调音器"
+          }
+        }
+      }
+    },
+    "Uncalibrated, readings can be off by 5 dB or more. After calibration about ±2 dB from 30 to 110 dB. Very loud sounds clip the microphone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未校准时读数可能偏差 5 dB 以上。校准后在 30–110 dB 范围内约 ±2 dB。很响的声音会使麦克风削波。"
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销"
+          }
+        }
+      }
+    },
+    "Unit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单位"
+          }
+        }
+      }
+    },
+    "Use it for resonance in tubes and glasses, beats between two phones, the limits of your hearing, or standing waves. Start quietly.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可用于研究管子和玻璃杯的共振、两部手机之间的拍频、你的听力范围或驻波。请从小音量开始。"
+          }
+        }
+      }
+    },
+    "Use it outdoors with a clear view of the sky. Distance adds up the track while you move.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在能清楚看到天空的户外使用。移动时会累计行程距离。"
+          }
+        }
+      }
+    },
+    "Usually within 5° after calibration; much worse near steel, speakers or cables.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "校准后误差通常在 5° 以内；靠近钢铁、扬声器或电缆时误差会大得多。"
+          }
+        }
+      }
+    },
+    "Vertical acceleration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "竖直加速度"
+          }
+        }
+      }
+    },
+    "Vertical velocity vy(t)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "竖直速度 vy(t)"
+          }
+        }
+      }
+    },
+    "Very loud: limit exposure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "很响：请减少暴露时间"
+          }
+        }
+      }
+    },
+    "Very quiet, like a recording studio": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非常安静，如录音棚"
+          }
+        }
+      }
+    },
+    "Vibration frequency and strength": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "振动频率与强度"
+          }
+        }
+      }
+    },
+    "Vibrometer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测振仪"
+          }
+        }
+      }
+    },
+    "Video": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频"
+          }
+        }
+      }
+    },
+    "Video Motion Tracking": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频运动追踪"
+          }
+        }
+      }
+    },
+    "Volume": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音量"
+          }
+        }
+      }
+    },
+    "W": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西"
+          }
+        }
+      }
+    },
+    "Waiting for a GPS fix…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待 GPS 定位…"
+          }
+        }
+      }
+    },
+    "Waiting for a fall": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待下落"
+          }
+        }
+      }
+    },
+    "Waiting for a sound…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待声音…"
+          }
+        }
+      }
+    },
+    "Waiting for the barometer…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待气压计…"
+          }
+        }
+      }
+    },
+    "Watch the axes while you move, ride a lift, a car or a swing. Record to save the data as CSV.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在移动、乘电梯、坐车或荡秋千时观察各轴读数。轻点“记录”可把数据保存为 CSV。"
+          }
+        }
+      }
+    },
+    "Watch the trend over hours: falling pressure often means bad weather is coming, rising pressure means it's clearing up.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "观察数小时内的趋势：气压下降往往意味着坏天气将至，气压上升则意味着天气转晴。"
+          }
+        }
+      }
+    },
+    "Waveform": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "波形"
+          }
+        }
+      }
+    },
+    "Weight: 3D Touch was removed, so the screen can't be used as a scale.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重量：3D Touch 已被取消，屏幕无法当作秤使用。"
+          }
+        }
+      }
+    },
+    "What the iPhone can't measure": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 无法测量的量"
+          }
+        }
+      }
+    },
+    "White noise": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "白噪声"
+          }
+        }
+      }
+    },
+    "Yaw": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偏航"
+          }
+        }
+      }
+    },
+    "Zero": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "归零"
+          }
+        }
+      }
+    },
+    "Zero points of the level and protractor, the sound meter offset and the light meter factor.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水平仪和量角器的零点、声级计的偏移量以及照度计的系数。"
+          }
+        }
+      }
+    },
+    "dB": {
+      "shouldTranslate": false
+    },
+    "dB(A), dB(C), Leq and max": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dB(A)、dB(C)、Leq 与最大值"
+          }
+        }
+      }
+    },
+    "dBFS": {
+      "shouldTranslate": false
+    },
+    "g within 1% with a well-measured length and small swings (under 15°).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摆长测量准确且摆角较小（15° 以内）时，g 的误差在 1% 以内。"
+          }
+        }
+      }
+    },
+    "h = gt²/8 (up and down)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "h = gt²/8（上升并落下）"
+          }
+        }
+      }
+    },
+    "h = ½gt²": {
+      "shouldTranslate": false
+    },
+    "held": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保持"
+          }
+        }
+      }
+    },
+    "iPhone 15 (171 g)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 15（171 g）"
+          }
+        }
+      }
+    },
+    "iPhone 15 Plus (201 g)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 15 Plus（201 g）"
+          }
+        }
+      }
+    },
+    "lx": {
+      "shouldTranslate": false
+    },
+    "m": {
+      "shouldTranslate": false
+    },
+    "m/s²": {
+      "shouldTranslate": false
+    },
+    "series": {
+      "shouldTranslate": false
+    },
+    "tan θ": {
+      "shouldTranslate": false
+    },
+    "x": {
+      "shouldTranslate": false
+    },
+    "y": {
+      "shouldTranslate": false
+    },
+    "z": {
+      "shouldTranslate": false
+    },
+    "μ to about ±0.02. Raise the board slowly and smoothly.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "μ 的误差约 ±0.02。请缓慢、平稳地抬起木板。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

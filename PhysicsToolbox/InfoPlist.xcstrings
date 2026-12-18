@@ -1,0 +1,132 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Physics Toolbox",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Physics Toolbox"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物理工具箱"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "PhysicsToolbox",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PhysicsToolbox"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物理工具箱"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "comment": "The camera measures light, colour and distance (AR ruler) and records videos for motion tracking.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The camera measures light, colour and distance (AR ruler) and records videos for motion tracking."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头用于测量光照、颜色和距离（AR 尺子），并录制用于运动追踪的视频。"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "comment": "Your location gives GPS speed and position, and true north for the compass.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your location gives GPS speed and position, and true north for the compass."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的位置用于 GPS 测速和定位，以及指南针的真北方向。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "The microphone measures sound level, frequency and timing.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The microphone measures sound level, frequency and timing."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "麦克风用于测量声级、频率和声控计时。"
+          }
+        }
+      }
+    },
+    "NSMotionUsageDescription": {
+      "comment": "Motion sensors measure tilt, acceleration, rotation, the magnetic field and air pressure.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motion sensors measure tilt, acceleration, rotation, the magnetic field and air pressure."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运动传感器用于测量倾斜、加速度、旋转、磁场和气压。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "comment": "Saves recorded slow-motion videos to your photo library.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saves recorded slow-motion videos to your photo library."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把录制的慢动作视频存储到你的照片图库。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
